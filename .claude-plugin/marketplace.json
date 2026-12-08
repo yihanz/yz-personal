@@ -286,6 +286,25 @@
       "skills": [
         "./"
       ]
+    },
+    {
+      "name": "anatomy",
+      "description": "Explain a technical idea as a real working object: crafted, interactive isometric SVG figures with many small precise parts, optional WebGL shaders and 3D, framed cards with live readouts, and printable A4 sheets.",
+      "category": "design",
+      "homepage": "https://github.com/wheresryan22/anatomy",
+      "author": {
+        "name": "Ryan"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wheresryan22/anatomy.git",
+        "ref": "main",
+        "sha": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80"
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ]
     }
   ]
 }

@@ -30,8 +30,9 @@ Each plugin is one skill from one upstream repository. Adding the marketplace in
 | text-to-lottie | Diffusion Studio | diffusionstudio/lottie | `skills/text-to-lottie` |
 | libraries-dev | Jakub Antalik | Jakubantalik/Libraries.dev | `skills/libraries-dev` |
 | taste-skill | Leon Lin | Leonxlnx/taste-skill | `skills/taste-skill` |
+| anatomy | Ryan | wheresryan22/anatomy | repository root |
 
-Nothing is copied into this repository. Each entry points at exactly one upstream skill folder and declares it with `skills: ["./"]`: thirteen are `git-subdir` sources at the skill's own folder, and unlazy, whose skill is its repository root, is a `url` source. Only that folder is fetched, so nothing else from the upstream repository is packaged or loaded. claude.ai lists each as one skill, and Claude Code loads each as one skill with no agents, connectors or plugin hooks. One skill defines a hook of its own: taste-skill's SKILL.md sets a Stop hook that runs its finish gate (`scripts/gate.mjs`) with Node while the skill is in use.
+Nothing is copied into this repository. Each entry points at exactly one upstream skill folder and declares it with `skills: ["./"]`: thirteen are `git-subdir` sources at the skill's own folder, and unlazy and anatomy, whose skills are their repositories' roots, are `url` sources. Only that folder is fetched, so nothing else from the upstream repository is packaged or loaded. claude.ai lists each as one skill, and Claude Code loads each as one skill with no agents, connectors or plugin hooks. One skill defines a hook of its own: taste-skill's SKILL.md sets a Stop hook that runs its finish gate (`scripts/gate.mjs`) with Node while the skill is in use.
 
 ## How updates reach you
 
