@@ -62,7 +62,7 @@
       "pbakaus/impeccable",
       "yihanz/yz-personal"
     ],
-    "directory": ["Humanizer (blader)", "Skills For Real Engineers (Matt Pocock)", "Raindrop.io (Raindrop; four bookmark skills on the raindrop connector, which claude.ai bound to the one he added by URL, so keep that connector)"],
+    "directory": ["Humanizer (blader)", "Raindrop.io (Raindrop; four bookmark skills on the raindrop connector, which claude.ai bound to the one he added by URL, so keep that connector)"],
     "plugins": {
       "yz-personal": ["no-ai-slop", "marketing-os", "unlazy", "design-qa", "cross-layer-drift-sweep", "verify-all-runtime-sinks", "libraries-dev", "taste-skill", "anatomy"]
     },
