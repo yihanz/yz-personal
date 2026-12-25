@@ -305,6 +305,26 @@
       "skills": [
         "./"
       ]
+    },
+    {
+      "name": "checklist-design",
+      "description": "Design review against Checklist Design's 138 published checklists for websites, web apps, mobile apps, design system components and user flows: audit goes item by item through the matching checklist and shows what is missing; critique gives quick peer feedback.",
+      "category": "design",
+      "homepage": "https://github.com/Checklist-Design/skills",
+      "author": {
+        "name": "Checklist Design"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Checklist-Design/skills.git",
+        "path": "skills/checklist-design",
+        "ref": "main",
+        "sha": "bfae71e507b1b7c03c12e0756402b60eb80f5d14"
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ]
     }
   ]
 }

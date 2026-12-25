@@ -8,7 +8,7 @@ Each plugin comes through the most official route that keeps it current:
 
 1. **Anthropic's directory**, when the author lists the plugin there (humanizer, Matt Pocock's skills). Anthropic reviews every version and claude.ai updates it on its own.
 2. **The author's own marketplace**, when claude.ai accepts it (impeccable). On Nov 25, 2026, claude.ai refused taste-skill's outright (it ships no `plugin.json` and does not set `strict: false`), so taste-skill comes through this marketplace. claude.ai refuses **Sync automatically** for a repository the Claude GitHub App cannot reach, and only the repository's owner can install the app there (humanizer's is refused).
-3. **This marketplace**, for everything else: skills with no marketplace, an author marketplace claude.ai refuses (taste-skill), and marketing-os, whose own marketplace did not update on its own in claude.ai; here it gets the job's checks. Claude Code keeps this marketplace current on its own.
+3. **This marketplace**, for everything else: skills with no marketplace, an author marketplace claude.ai refuses (taste-skill), a plugin that adds more than its skill (checklist-design, whose own plugin also installs a hook that reads every prompt), and marketing-os, whose own marketplace did not update on its own in claude.ai; here it gets the job's checks. Claude Code keeps this marketplace current on its own.
 
 ## What it carries
 
@@ -31,8 +31,9 @@ Each plugin is one skill from one upstream repository. Adding the marketplace in
 | libraries-dev | Jakub Antalik | Jakubantalik/Libraries.dev | `skills/libraries-dev` |
 | taste-skill | Leon Lin | Leonxlnx/taste-skill | `skills/taste-skill` |
 | anatomy | Ryan | wheresryan22/anatomy | repository root |
+| checklist-design | Checklist Design | Checklist-Design/skills | `skills/checklist-design` |
 
-Nothing is copied into this repository. Each entry points at exactly one upstream skill folder and declares it with `skills: ["./"]`: thirteen are `git-subdir` sources at the skill's own folder, and unlazy and anatomy, whose skills are their repositories' roots, are `url` sources. Only that folder is fetched, so nothing else from the upstream repository is packaged or loaded. claude.ai lists each as one skill, and Claude Code loads each as one skill with no agents, connectors or plugin hooks. One skill defines a hook of its own: taste-skill's SKILL.md sets a Stop hook that runs its finish gate (`scripts/gate.mjs`) with Node while the skill is in use.
+Nothing is copied into this repository. Each entry points at exactly one upstream skill folder and declares it with `skills: ["./"]`: fourteen are `git-subdir` sources at the skill's own folder, and unlazy and anatomy, whose skills are their repositories' roots, are `url` sources. Only that folder is fetched, so nothing else from the upstream repository is packaged or loaded. claude.ai lists each as one skill, and Claude Code loads each as one skill with no agents, connectors or plugin hooks. One skill defines a hook of its own: taste-skill's SKILL.md sets a Stop hook that runs its finish gate (`scripts/gate.mjs`) with Node while the skill is in use.
 
 ## How updates reach you
 

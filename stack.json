@@ -26,7 +26,8 @@
       "scientific-critical-thinking@yz-personal": true,
       "figma-generate-project-plan@yz-personal": true,
       "figma-video-interaction-mapper@yz-personal": true,
-      "anatomy@yz-personal": true
+      "anatomy@yz-personal": true,
+      "checklist-design@yz-personal": true
     },
     "env": {
       "HYPERFRAMES_NO_TELEMETRY": "1"
@@ -64,7 +65,7 @@
     ],
     "directory": ["Humanizer (blader)", "Raindrop.io (Raindrop; four bookmark skills on the raindrop connector, which claude.ai bound to the one he added by URL, so keep that connector)"],
     "plugins": {
-      "yz-personal": ["no-ai-slop", "marketing-os", "unlazy", "design-qa", "cross-layer-drift-sweep", "verify-all-runtime-sinks", "libraries-dev", "taste-skill", "anatomy"]
+      "yz-personal": ["no-ai-slop", "marketing-os", "unlazy", "design-qa", "cross-layer-drift-sweep", "verify-all-runtime-sinks", "libraries-dev", "taste-skill", "anatomy", "checklist-design"]
     },
     "optional": {
       "yz-personal": ["database-lookup", "scientific-critical-thinking", "figma-generate-project-plan", "figma-video-interaction-mapper", "text-to-lottie", "visual-verdict"],
