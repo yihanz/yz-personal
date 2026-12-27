@@ -88,7 +88,9 @@ def codex():
         print("Codex not found; skipping")
         return
     for name, repo in cx["marketplaces"].items():
-        run(CODEX, "plugin", "marketplace", "add", repo, ok_fail=True)
+        # A repository too large for Codex's 30-second clone names the folders it needs.
+        sparse = [a for path in cx.get("sparse", {}).get(name, []) for a in ("--sparse", path)]
+        run(CODEX, "plugin", "marketplace", "add", repo, *sparse, ok_fail=True)
     # `codex plugin list` prints "<id>  installed, enabled  ..." or "<id>  not installed  ...".
     have = set()
     for line in run(CODEX, "plugin", "list", ok_fail=True, read=True).splitlines():

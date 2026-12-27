@@ -39,6 +39,9 @@
       "impeccable": "pbakaus/impeccable",
       "agent-browser": "vercel-labs/agent-browser"
     },
+    "sparse": {
+      "impeccable": [".claude-plugin", "plugin"]
+    },
     "plugins": [
       "taste-skill@taste-skill",
       "impeccable@impeccable",
