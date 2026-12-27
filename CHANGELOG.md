@@ -4,6 +4,7 @@ The scheduled pin job writes one line per upstream change under "Upstream pin mo
 
 ## Marketplace changes
 
+- 2026-12-27 · The daily updater keeps npm at 12 or later. Homebrew installs the npm that Node ships with, still 11, and npm 12 is the first that does not run a package's install scripts until the package is approved.
 - 2026-12-27 · `stack.json` names the folders Codex needs from a marketplace repository too large for its 30-second clone (`codex.sparse`), and the bootstrap passes them as `--sparse`. impeccable is the first: its daily Codex upgrade had been timing out.
 - 2026-12-25 · Added checklist-design, Checklist Design's review skill with its 138 published checklists bundled, as one skill at `skills/checklist-design`. Its author also publishes a Claude marketplace, but that plugin installs a `UserPromptSubmit` hook that matches words such as "audit" and "critique" in every prompt and directs Claude to this skill, whatever the request is about; here only the skill folder is packaged, so the hook is left out. The skill is markdown only, with no hooks or pre-approved tools of its own.
 - 2026-12-08 · Added anatomy, wheresryan22's skill for interactive isometric figures that explain an idea as a working object, as one skill at its repository root (a `url` source, like unlazy). Its author ships it only through `npx skills` and manual copies, with no Claude marketplace or directory listing, so this is its auto-updating Claude route. It defines no hooks or pre-approved tools; its `agents/openai.yaml` is Codex metadata and loads nothing in Claude.

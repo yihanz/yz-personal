@@ -13,6 +13,10 @@ git -C "$ROOT" pull --ff-only --quiet || echo "repo pull failed"
 
 brew update --quiet && brew upgrade $(python3 -c "import json;print(' '.join(json.load(open('$ROOT/stack.json'))['brew']))") 2>&1 | tail -5
 
+# Homebrew brings the npm that Node ships with, and puts it back at every Node upgrade. From npm 12 on,
+# a package runs its own install scripts only once it has been approved.
+[ "$(npm -v | cut -d. -f1)" -ge 12 ] || npm install -g npm@12 2>&1 | tail -1
+
 npx -y skills@latest update -g -y 2>&1 | tail -3
 
 if command -v claude >/dev/null; then
